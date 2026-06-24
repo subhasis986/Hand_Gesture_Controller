@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+pyautogui
+
+# python --version
+# Python 3.11.x
+# py -3.11 -m venv venv
+# venv\Scripts\activate
+# pip install opencv-python mediapipe==0.10.9 pyautogui
+# python main.py
